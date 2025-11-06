@@ -1,0 +1,57 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# --- Data ---
+data/*.csv
+data/*.xlsx
+data/*.json
+!data/.gitkeep   # если хочешь оставить папку data пустой, но закоммитить её
+
+# --- Model artifacts ---
+*.pkl
+*.joblib
+*.h5
+*.model
+*.pt
+*.onnx
+
+# --- Logs and outputs ---
+*.log
+*.out
+*.err
+logs/
+output/
+results/
+submission.csv
+
+# --- IDE / Editors ---
+.vscode/
+.idea/
+*.iml
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+*.pid
+*.tar
+*.log
+docker-compose.override.yml
+
